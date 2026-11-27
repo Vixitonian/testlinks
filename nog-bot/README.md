@@ -49,7 +49,7 @@ Powered by the **Whacom Multi-Session WhatsApp Gateway** (`whacom.dxinnovationhu
 
 ## 🛠 Tech Stack & Architecture
 * **Gateway:** Whacom Multi-Session WhatsApp Gateway (`http://127.0.0.1:3500` / `https://whacom.dxinnovationhub.com`)
-* **Session ID:** `Vixito` (`wh_236268edf9b7ae1eb7db62eec4316b5d`)
+* **Session ID:** `Vixito` (`wh_d08dd8356d2a929a46aa35bbab4b3b78`)
 * **Runtime:** Node.js v24 (Native `node:sqlite` and `node:http`)
 * **Database:** SQLite (`nog_event.db`) with tables: `attendees`, `prayer_requests`, `user_states`, `message_logs`
 * **Local Port:** `3700` (`http://127.0.0.1:3700`)

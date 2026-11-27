@@ -11,7 +11,7 @@ const fs = require('node:fs');
 const PORT = process.env.NOG_PORT || 3700;
 const WHACOM_URL = process.env.WHACOM_URL || 'http://127.0.0.1:3500';
 const WHACOM_SESSION = process.env.WHACOM_SESSION || 'Vixito';
-const WHACOM_API_KEY = process.env.WHACOM_API_KEY || 'wh_236268edf9b7ae1eb7db62eec4316b5d';
+const WHACOM_API_KEY = process.env.WHACOM_API_KEY || 'wh_d08dd8356d2a929a46aa35bbab4b3b78';
 
 // Database Setup
 const DB_FILE = path.join(__dirname, 'nog_event.db');

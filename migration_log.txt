@@ -1,0 +1,534 @@
+[2026-11-18 21:28:54] === Starting Mobilization Data Population ===
+[2026-11-18 21:28:55] Loaded 110 regions from DB.
+[2026-11-18 21:28:55] Fetching existing coupons from DB for duplicate detection...
+[2026-11-18 21:28:55] Found 668 unique phone-region pairs in DB.
+[2026-11-18 21:28:55] Reading /home/deploy/.bein/projects/testlinks/Mobilization_Consolidated_Mapped_Regions.xlsx...
+[2026-11-18 21:28:56] Read 7373 data rows from Excel.
+[2026-11-18 21:28:56] Tasks remaining to upload: 7373
+[2026-11-18 21:28:56] Launching 25 upload workers...
+[2026-11-18 21:29:00] Progress: 500/7373 (6.8%) | Rate: 114.4 rows/s | ETA: 60s
+[2026-11-18 21:29:14] Warning: row 940 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 965 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 955 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 957 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 958 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 962 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 960 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 966 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 968 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 970 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 972 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 975 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 977 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 973 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 974 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 967 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 971 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 979 failed: Max retries exceeded
+[2026-11-18 21:29:14] Warning: row 976 failed: Max retries exceeded
+[2026-11-18 21:29:15] Warning: row 964 failed: Max retries exceeded
+[2026-11-18 21:29:15] Warning: row 963 failed: Max retries exceeded
+[2026-11-18 21:29:15] Warning: row 951 failed: Max retries exceeded
+[2026-11-18 21:29:15] Warning: row 969 failed: Max retries exceeded
+[2026-11-18 21:29:15] Warning: row 978 failed: Max retries exceeded
+[2026-11-18 21:29:15] Warning: row 961 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 981 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 980 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 987 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 983 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 988 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 989 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 982 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 986 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 985 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 992 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 991 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 997 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 998 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 995 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 993 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 994 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 984 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 999 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 1000 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 1001 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 990 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 1003 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 1004 failed: Max retries exceeded
+[2026-11-18 21:29:25] Warning: row 1002 failed: Max retries exceeded
+[2026-11-18 21:29:26] Warning: row 996 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1007 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1006 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1010 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1008 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1009 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1013 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1011 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1012 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1018 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1017 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1005 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1014 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1020 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1019 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1021 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1022 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1023 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1024 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1016 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1025 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1015 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1026 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1027 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1028 failed: Max retries exceeded
+[2026-11-18 21:29:36] Warning: row 1029 failed: Max retries exceeded
+[2026-11-18 21:29:46] Warning: row 1034 failed: Max retries exceeded
+[2026-11-18 21:29:46] Warning: row 1032 failed: Max retries exceeded
+[2026-11-18 21:29:46] Warning: row 1031 failed: Max retries exceeded
+[2026-11-18 21:29:46] Warning: row 1037 failed: Max retries exceeded
+[2026-11-18 21:29:46] Warning: row 1035 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1038 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1048 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1045 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1040 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1033 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1039 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1049 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1036 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1041 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1044 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1042 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1043 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1051 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1052 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1053 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1054 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1050 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1030 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1046 failed: Max retries exceeded
+[2026-11-18 21:29:47] Warning: row 1047 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1055 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1056 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1057 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1059 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1060 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1062 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1061 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1063 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1064 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1065 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1067 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1066 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1068 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1069 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1070 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1071 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1074 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1073 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1072 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1075 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1058 failed: Max retries exceeded
+[2026-11-18 21:29:57] Warning: row 1077 failed: Max retries exceeded
+[2026-11-18 21:29:58] Warning: row 1076 failed: Max retries exceeded
+[2026-11-18 21:29:58] Warning: row 1078 failed: Max retries exceeded
+[2026-11-18 21:29:58] Warning: row 1079 failed: Max retries exceeded
+[2026-11-18 21:30:01] Progress: 1000/7373 (13.6%) | Rate: 15.4 rows/s | ETA: 413s
+[2026-11-18 21:30:04] Progress: 1500/7373 (20.3%) | Rate: 21.9 rows/s | ETA: 268s
+[2026-11-18 21:30:15] Warning: row 1685 failed: Max retries exceeded
+[2026-11-18 21:30:15] Warning: row 1687 failed: Max retries exceeded
+[2026-11-18 21:30:15] Warning: row 1686 failed: Max retries exceeded
+[2026-11-18 21:30:15] Warning: row 1690 failed: Max retries exceeded
+[2026-11-18 21:30:15] Warning: row 1689 failed: Max retries exceeded
+[2026-11-18 21:30:15] Warning: row 1697 failed: Max retries exceeded
+[2026-11-18 21:30:15] Warning: row 1699 failed: Max retries exceeded
+[2026-11-18 21:30:15] Warning: row 1696 failed: Max retries exceeded
+[2026-11-18 21:30:15] Warning: row 1704 failed: Max retries exceeded
+[2026-11-18 21:30:15] Warning: row 1702 failed: Max retries exceeded
+[2026-11-18 21:30:15] Warning: row 1698 failed: Max retries exceeded
+[2026-11-18 21:30:15] Warning: row 1703 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1700 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1701 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1693 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1692 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1691 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1694 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1678 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1677 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1674 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1688 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1695 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1679 failed: Max retries exceeded
+[2026-11-18 21:30:16] Warning: row 1671 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1707 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1706 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1710 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1709 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1711 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1713 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1714 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1716 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1705 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1715 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1717 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1718 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1720 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1721 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1722 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1712 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1723 failed: Max retries exceeded
+[2026-11-18 21:30:26] Warning: row 1724 failed: Max retries exceeded
+[2026-11-18 21:30:27] Warning: row 1726 failed: Max retries exceeded
+[2026-11-18 21:30:27] Warning: row 1708 failed: Max retries exceeded
+[2026-11-18 21:30:27] Warning: row 1719 failed: Max retries exceeded
+[2026-11-18 21:30:27] Warning: row 1727 failed: Max retries exceeded
+[2026-11-18 21:30:27] Warning: row 1729 failed: Max retries exceeded
+[2026-11-18 21:30:27] Warning: row 1728 failed: Max retries exceeded
+[2026-11-18 21:30:27] Warning: row 1725 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1732 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1731 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1733 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1730 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1734 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1735 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1737 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1738 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1751 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1740 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1742 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1743 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1744 failed: Max retries exceeded
+[2026-11-18 21:30:37] Warning: row 1739 failed: Max retries exceeded
+[2026-11-18 21:30:38] Warning: row 1745 failed: Max retries exceeded
+[2026-11-18 21:30:38] Warning: row 1748 failed: Max retries exceeded
+[2026-11-18 21:30:38] Warning: row 1747 failed: Max retries exceeded
+[2026-11-18 21:30:38] Warning: row 1736 failed: Max retries exceeded
+[2026-11-18 21:30:38] Warning: row 1750 failed: Max retries exceeded
+[2026-11-18 21:30:38] Warning: row 1749 failed: Max retries exceeded
+[2026-11-18 21:30:38] Warning: row 1752 failed: Max retries exceeded
+[2026-11-18 21:30:38] Warning: row 1746 failed: Max retries exceeded
+[2026-11-18 21:30:38] Warning: row 1741 failed: Max retries exceeded
+[2026-11-18 21:30:38] Warning: row 1753 failed: Max retries exceeded
+[2026-11-18 21:30:39] Warning: row 1754 failed: Max retries exceeded
+[2026-11-18 21:30:47] Warning: row 1762 failed: Max retries exceeded
+[2026-11-18 21:30:47] Warning: row 1755 failed: Max retries exceeded
+[2026-11-18 21:30:47] Warning: row 1761 failed: Max retries exceeded
+[2026-11-18 21:30:47] Warning: row 1760 failed: Max retries exceeded
+[2026-11-18 21:30:47] Warning: row 1758 failed: Max retries exceeded
+[2026-11-18 21:30:47] Warning: row 1756 failed: Max retries exceeded
+[2026-11-18 21:30:47] Warning: row 1757 failed: Max retries exceeded
+[2026-11-18 21:30:47] Warning: row 1759 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1763 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1764 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1766 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1767 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1768 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1770 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1769 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1772 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1774 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1773 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1771 failed: Max retries exceeded
+[2026-11-18 21:30:48] Warning: row 1775 failed: Max retries exceeded
+[2026-11-18 21:30:49] Warning: row 1765 failed: Max retries exceeded
+[2026-11-18 21:30:49] Warning: row 1778 failed: Max retries exceeded
+[2026-11-18 21:30:49] Warning: row 1776 failed: Max retries exceeded
+[2026-11-18 21:30:49] Warning: row 1777 failed: Max retries exceeded
+[2026-11-18 21:30:50] Warning: row 1779 failed: Max retries exceeded
+[2026-11-18 21:30:58] Warning: row 1781 failed: Max retries exceeded
+[2026-11-18 21:30:58] Warning: row 1783 failed: Max retries exceeded
+[2026-11-18 21:30:58] Warning: row 1784 failed: Max retries exceeded
+[2026-11-18 21:30:58] Warning: row 1785 failed: Max retries exceeded
+[2026-11-18 21:30:58] Warning: row 1780 failed: Max retries exceeded
+[2026-11-18 21:30:58] Warning: row 1786 failed: Max retries exceeded
+[2026-11-18 21:30:58] Warning: row 1782 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1788 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1787 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1790 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1789 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1791 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1793 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1792 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1795 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1794 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1796 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1797 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1798 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1799 failed: Max retries exceeded
+[2026-11-18 21:30:59] Warning: row 1800 failed: Max retries exceeded
+[2026-11-18 21:31:00] Warning: row 1802 failed: Max retries exceeded
+[2026-11-18 21:31:00] Warning: row 1801 failed: Max retries exceeded
+[2026-11-18 21:31:00] Warning: row 1803 failed: Max retries exceeded
+[2026-11-18 21:31:01] Warning: row 1804 failed: Max retries exceeded
+[2026-11-18 21:31:04] Progress: 2000/7373 (27.1%) | Rate: 15.7 rows/s | ETA: 342s
+[2026-11-18 21:31:15] Warning: row 2409 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2411 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2417 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2418 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2412 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2413 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2421 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2419 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2428 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2416 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2426 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2407 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2423 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2406 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2422 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2429 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2427 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2425 failed: Max retries exceeded
+[2026-11-18 21:31:15] Warning: row 2414 failed: Max retries exceeded
+[2026-11-18 21:31:16] Warning: row 2410 failed: Max retries exceeded
+[2026-11-18 21:31:16] Warning: row 2403 failed: Max retries exceeded
+[2026-11-18 21:31:16] Warning: row 2405 failed: Max retries exceeded
+[2026-11-18 21:31:16] Warning: row 2424 failed: Max retries exceeded
+[2026-11-18 21:31:16] Warning: row 2420 failed: Max retries exceeded
+[2026-11-18 21:31:16] Warning: row 2415 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2434 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2436 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2443 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2441 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2432 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2431 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2439 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2445 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2444 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2446 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2447 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2442 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2448 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2430 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2433 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2452 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2435 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2450 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2451 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2453 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2437 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2454 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2438 failed: Max retries exceeded
+[2026-11-18 21:31:26] Warning: row 2440 failed: Max retries exceeded
+[2026-11-18 21:31:27] Warning: row 2449 failed: Max retries exceeded
+[2026-11-18 21:31:36] Warning: row 2457 failed: Max retries exceeded
+[2026-11-18 21:31:36] Warning: row 2458 failed: Max retries exceeded
+[2026-11-18 21:31:36] Warning: row 2455 failed: Max retries exceeded
+[2026-11-18 21:31:36] Warning: row 2459 failed: Max retries exceeded
+[2026-11-18 21:31:36] Warning: row 2462 failed: Max retries exceeded
+[2026-11-18 21:31:36] Warning: row 2461 failed: Max retries exceeded
+[2026-11-18 21:31:36] Warning: row 2463 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2464 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2465 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2467 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2466 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2468 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2469 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2456 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2470 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2474 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2475 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2473 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2478 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2460 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2476 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2472 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2471 failed: Max retries exceeded
+[2026-11-18 21:31:37] Warning: row 2477 failed: Max retries exceeded
+[2026-11-18 21:31:38] Warning: row 2479 failed: Max retries exceeded
+[2026-11-18 21:31:47] Warning: row 2480 failed: Max retries exceeded
+[2026-11-18 21:31:47] Warning: row 2483 failed: Max retries exceeded
+[2026-11-18 21:31:47] Warning: row 2481 failed: Max retries exceeded
+[2026-11-18 21:31:47] Warning: row 2482 failed: Max retries exceeded
+[2026-11-18 21:31:47] Warning: row 2484 failed: Max retries exceeded
+[2026-11-18 21:31:47] Warning: row 2488 failed: Max retries exceeded
+[2026-11-18 21:31:47] Warning: row 2487 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2485 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2489 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2491 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2496 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2492 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2498 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2499 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2497 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2503 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2493 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2502 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2494 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2495 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2500 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2501 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2490 failed: Max retries exceeded
+[2026-11-18 21:31:48] Warning: row 2504 failed: Max retries exceeded
+[2026-11-18 21:31:49] Warning: row 2486 failed: Max retries exceeded
+[2026-11-18 21:46:10] === Resuming Mobilization Data Population (Polite 5-Worker Mode) ===
+[2026-11-18 21:46:11] Loaded 110 regions from DB.
+[2026-11-18 21:46:11] Fetching all existing coupons from DB for accurate duplicate detection...
+[2026-11-18 21:46:16] Found 3987 existing phone+region pairs in DB (total DB rows: 4134).
+[2026-11-18 21:46:16] Reading /home/deploy/.bein/projects/testlinks/Mobilization_Consolidated_Mapped_Regions.xlsx...
+[2026-11-18 21:46:17] Read 7373 data rows from Excel.
+[2026-11-18 21:46:17] Checkpoint has 2000 indices.
+[2026-11-18 21:46:17] Skipped 1429 rows already verified in DB.
+[2026-11-18 21:46:17] Actual remaining tasks to insert: 3944
+[2026-11-18 21:46:17] Launching 5 polite upload workers...
+[2026-11-18 21:46:27] Progress: 250/3944 (6.3%) | Rate: 26.4 rows/s | ETA: 140s
+[2026-11-18 21:46:36] Progress: 500/3944 (12.7%) | Rate: 27.3 rows/s | ETA: 126s
+[2026-11-18 21:46:45] Warning: row 3958 failed: Max retries
+[2026-11-18 21:46:45] Warning: row 3961 failed: Max retries
+[2026-11-18 21:46:45] Warning: row 3960 failed: Max retries
+[2026-11-18 21:46:45] Warning: row 3959 failed: Max retries
+[2026-11-18 21:46:45] Warning: row 3957 failed: Max retries
+[2026-11-18 21:46:52] Warning: row 3964 failed: Max retries
+[2026-11-18 21:46:52] Warning: row 3966 failed: Max retries
+[2026-11-18 21:46:52] Warning: row 3965 failed: Max retries
+[2026-11-18 21:46:52] Warning: row 3963 failed: Max retries
+[2026-11-18 21:46:53] Warning: row 3962 failed: Max retries
+[2026-11-18 21:46:59] Warning: row 3967 failed: Max retries
+[2026-11-18 21:46:59] Warning: row 3968 failed: Max retries
+[2026-11-18 21:46:59] Warning: row 3970 failed: Max retries
+[2026-11-18 21:46:59] Warning: row 3969 failed: Max retries
+[2026-11-18 21:47:00] Warning: row 3971 failed: Max retries
+[2026-11-18 21:47:06] Progress: 750/3944 (19.0%) | Rate: 15.6 rows/s | ETA: 205s
+[2026-11-18 21:47:14] Progress: 1000/3944 (25.4%) | Rate: 17.5 rows/s | ETA: 168s
+[2026-11-18 21:47:27] Warning: row 4579 failed: Max retries
+[2026-11-18 21:47:27] Warning: row 4578 failed: Max retries
+[2026-11-18 21:47:27] Warning: row 4581 failed: Max retries
+[2026-11-18 21:47:27] Warning: row 4580 failed: Max retries
+[2026-11-18 21:47:27] Warning: row 4582 failed: Max retries
+[2026-11-18 21:47:34] Warning: row 4586 failed: Max retries
+[2026-11-18 21:47:34] Warning: row 4585 failed: Max retries
+[2026-11-18 21:47:34] Warning: row 4583 failed: Max retries
+[2026-11-18 21:47:34] Warning: row 4584 failed: Max retries
+[2026-11-18 21:47:35] Warning: row 4587 failed: Max retries
+[2026-11-18 21:47:41] Warning: row 4589 failed: Max retries
+[2026-11-18 21:47:41] Warning: row 4590 failed: Max retries
+[2026-11-18 21:47:41] Warning: row 4591 failed: Max retries
+[2026-11-18 21:47:41] Warning: row 4588 failed: Max retries
+[2026-11-18 21:47:41] Warning: row 4592 failed: Max retries
+[2026-11-18 21:47:48] Warning: row 4593 failed: Max retries
+[2026-11-18 21:47:48] Warning: row 4595 failed: Max retries
+[2026-11-18 21:47:48] Warning: row 4594 failed: Max retries
+[2026-11-18 21:47:48] Warning: row 4596 failed: Max retries
+[2026-11-18 21:47:48] Warning: row 4597 failed: Max retries
+[2026-11-18 21:47:54] Warning: row 4598 failed: Max retries
+[2026-11-18 21:47:55] Warning: row 4599 failed: Max retries
+[2026-11-18 21:47:55] Warning: row 4601 failed: Max retries
+[2026-11-18 21:47:55] Warning: row 4600 failed: Max retries
+[2026-11-18 21:47:55] Warning: row 4602 failed: Max retries
+[2026-11-18 21:48:01] Warning: row 4603 failed: Max retries
+[2026-11-18 21:48:01] Warning: row 4605 failed: Max retries
+[2026-11-18 21:48:01] Warning: row 4606 failed: Max retries
+[2026-11-18 21:48:01] Warning: row 4604 failed: Max retries
+[2026-11-18 21:48:03] Progress: 1250/3944 (31.7%) | Rate: 11.8 rows/s | ETA: 228s
+[2026-11-18 21:48:12] Progress: 1500/3944 (38.0%) | Rate: 13.1 rows/s | ETA: 187s
+[2026-11-18 21:48:22] Progress: 1750/3944 (44.4%) | Rate: 14.1 rows/s | ETA: 156s
+[2026-11-18 21:48:29] Warning: row 5217 failed: Max retries
+[2026-11-18 21:48:29] Warning: row 5218 failed: Max retries
+[2026-11-18 21:48:29] Warning: row 5220 failed: Max retries
+[2026-11-18 21:48:29] Warning: row 5219 failed: Max retries
+[2026-11-18 21:48:29] Warning: row 5221 failed: Max retries
+[2026-11-18 21:48:36] Warning: row 5222 failed: Max retries
+[2026-11-18 21:48:36] Warning: row 5223 failed: Max retries
+[2026-11-18 21:48:36] Warning: row 5224 failed: Max retries
+[2026-11-18 21:48:36] Warning: row 5225 failed: Max retries
+[2026-11-18 21:48:36] Warning: row 5226 failed: Max retries
+[2026-11-18 21:48:43] Warning: row 5229 failed: Max retries
+[2026-11-18 21:48:43] Warning: row 5227 failed: Max retries
+[2026-11-18 21:48:43] Warning: row 5228 failed: Max retries
+[2026-11-18 21:48:43] Warning: row 5230 failed: Max retries
+[2026-11-18 21:48:43] Warning: row 5231 failed: Max retries
+[2026-11-18 21:48:50] Warning: row 5233 failed: Max retries
+[2026-11-18 21:48:50] Warning: row 5234 failed: Max retries
+[2026-11-18 21:48:50] Warning: row 5235 failed: Max retries
+[2026-11-18 21:48:50] Warning: row 5236 failed: Max retries
+[2026-11-18 21:48:50] Warning: row 5232 failed: Max retries
+[2026-11-18 21:48:57] Warning: row 5237 failed: Max retries
+[2026-11-18 21:48:57] Warning: row 5238 failed: Max retries
+[2026-11-18 21:48:57] Warning: row 5239 failed: Max retries
+[2026-11-18 21:48:57] Warning: row 5240 failed: Max retries
+[2026-11-18 21:48:58] Warning: row 5241 failed: Max retries
+[2026-11-18 21:49:08] Progress: 2000/3944 (50.7%) | Rate: 11.7 rows/s | ETA: 165s
+[2026-11-18 21:49:17] Progress: 2250/3944 (57.0%) | Rate: 12.5 rows/s | ETA: 135s
+[2026-11-18 21:49:28] Warning: row 5849 failed: Max retries
+[2026-11-18 21:49:28] Warning: row 5852 failed: Max retries
+[2026-11-18 21:49:28] Warning: row 5854 failed: Max retries
+[2026-11-18 21:49:28] Warning: row 5851 failed: Max retries
+[2026-11-18 21:49:28] Warning: row 5850 failed: Max retries
+[2026-11-18 21:49:35] Warning: row 5855 failed: Max retries
+[2026-11-18 21:49:35] Warning: row 5856 failed: Max retries
+[2026-11-18 21:49:35] Warning: row 5857 failed: Max retries
+[2026-11-18 21:49:35] Warning: row 5858 failed: Max retries
+[2026-11-18 21:49:35] Warning: row 5859 failed: Max retries
+[2026-11-18 21:49:42] Warning: row 5861 failed: Max retries
+[2026-11-18 21:49:42] Warning: row 5862 failed: Max retries
+[2026-11-18 21:49:42] Warning: row 5860 failed: Max retries
+[2026-11-18 21:49:42] Warning: row 5864 failed: Max retries
+[2026-11-18 21:49:42] Warning: row 5863 failed: Max retries
+[2026-11-18 21:49:48] Warning: row 5865 failed: Max retries
+[2026-11-18 21:49:48] Warning: row 5866 failed: Max retries
+[2026-11-18 21:49:49] Warning: row 5867 failed: Max retries
+[2026-11-18 21:49:49] Warning: row 5869 failed: Max retries
+[2026-11-18 21:49:49] Warning: row 5868 failed: Max retries
+[2026-11-18 21:49:55] Warning: row 5870 failed: Max retries
+[2026-11-18 21:49:55] Warning: row 5871 failed: Max retries
+[2026-11-18 21:49:55] Warning: row 5873 failed: Max retries
+[2026-11-18 21:49:55] Warning: row 5874 failed: Max retries
+[2026-11-18 21:49:55] Warning: row 5872 failed: Max retries
+[2026-11-18 21:50:04] Progress: 2500/3944 (63.4%) | Rate: 11.0 rows/s | ETA: 131s
+[2026-11-18 21:50:13] Progress: 2750/3944 (69.7%) | Rate: 11.7 rows/s | ETA: 102s
+[2026-11-18 21:50:27] Warning: row 6485 failed: Max retries
+[2026-11-18 21:50:27] Warning: row 6486 failed: Max retries
+[2026-11-18 21:50:27] Warning: row 6487 failed: Max retries
+[2026-11-18 21:50:27] Warning: row 6484 failed: Max retries
+[2026-11-18 21:50:28] Warning: row 6488 failed: Max retries
+[2026-11-18 21:50:34] Warning: row 6489 failed: Max retries
+[2026-11-18 21:50:34] Warning: row 6491 failed: Max retries
+[2026-11-18 21:50:34] Warning: row 6490 failed: Max retries
+[2026-11-18 21:50:34] Warning: row 6492 failed: Max retries
+[2026-11-18 21:50:34] Warning: row 6494 failed: Max retries
+[2026-11-18 21:50:41] Warning: row 6495 failed: Max retries
+[2026-11-18 21:50:41] Warning: row 6498 failed: Max retries
+[2026-11-18 21:50:41] Warning: row 6497 failed: Max retries
+[2026-11-18 21:50:41] Warning: row 6499 failed: Max retries
+[2026-11-18 21:50:41] Warning: row 6496 failed: Max retries
+[2026-11-18 21:50:47] Warning: row 6500 failed: Max retries
+[2026-11-18 21:50:48] Warning: row 6501 failed: Max retries
+[2026-11-18 21:50:48] Warning: row 6502 failed: Max retries
+[2026-11-18 21:50:48] Warning: row 6504 failed: Max retries
+[2026-11-18 21:50:48] Warning: row 6503 failed: Max retries
+[2026-11-18 21:50:54] Warning: row 6505 failed: Max retries
+[2026-11-18 21:50:55] Warning: row 6506 failed: Max retries
+[2026-11-18 21:50:55] Warning: row 6507 failed: Max retries
+[2026-11-18 21:50:55] Warning: row 6509 failed: Max retries
+[2026-11-18 21:50:55] Warning: row 6508 failed: Max retries
+[2026-11-18 21:51:01] Warning: row 6510 failed: Max retries
+[2026-11-18 21:51:01] Progress: 3000/3944 (76.1%) | Rate: 10.6 rows/s | ETA: 89s
+[2026-11-18 21:51:01] Warning: row 6511 failed: Max retries
+[2026-11-18 21:51:10] Progress: 3250/3944 (82.4%) | Rate: 11.1 rows/s | ETA: 62s
+[2026-11-18 21:51:19] Progress: 3500/3944 (88.7%) | Rate: 11.6 rows/s | ETA: 38s
+[2026-11-18 21:51:28] Warning: row 7122 failed: Max retries
+[2026-11-18 21:51:28] Warning: row 7124 failed: Max retries
+[2026-11-18 21:51:28] Warning: row 7121 failed: Max retries
+[2026-11-18 21:51:29] Warning: row 7123 failed: Max retries
+[2026-11-18 21:51:29] Warning: row 7125 failed: Max retries
+[2026-11-18 21:51:35] Warning: row 7126 failed: Max retries
+[2026-11-18 21:51:35] Warning: row 7128 failed: Max retries
+[2026-11-18 21:51:36] Warning: row 7129 failed: Max retries
+[2026-11-18 21:51:36] Warning: row 7127 failed: Max retries
+[2026-11-18 21:51:36] Warning: row 7130 failed: Max retries
+[2026-11-18 21:51:42] Warning: row 7131 failed: Max retries
+[2026-11-18 21:51:42] Warning: row 7132 failed: Max retries
+[2026-11-18 21:51:43] Warning: row 7133 failed: Max retries
+[2026-11-18 21:51:43] Warning: row 7134 failed: Max retries
+[2026-11-18 21:51:43] Warning: row 7135 failed: Max retries
+[2026-11-18 21:51:49] Warning: row 7137 failed: Max retries
+[2026-11-18 21:51:49] Warning: row 7138 failed: Max retries
+[2026-11-18 21:51:50] Warning: row 7139 failed: Max retries
+[2026-11-18 21:51:50] Warning: row 7140 failed: Max retries
+[2026-11-18 21:51:50] Warning: row 7141 failed: Max retries
+[2026-11-18 21:51:56] Warning: row 7142 failed: Max retries
+[2026-11-18 21:51:56] Warning: row 7143 failed: Max retries
+[2026-11-18 21:51:56] Warning: row 7144 failed: Max retries
+[2026-11-18 21:51:56] Warning: row 7145 failed: Max retries
+[2026-11-18 21:51:57] Warning: row 7146 failed: Max retries
+[2026-11-18 21:52:07] Progress: 3750/3944 (95.1%) | Rate: 10.7 rows/s | ETA: 18s
+[2026-11-18 21:52:08] === Successfully finished: 3798 rows inserted in 350.8s ===

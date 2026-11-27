@@ -1,0 +1,112 @@
+[2026-11-21 10:06:50] === Starting Mobilization Import ===
+[2026-11-21 10:06:50] Fetching all existing coupons in DB to ensure zero duplicate insertion...
+[2026-11-21 10:06:56] Found 13069 total DB rows, 12474 unique existing phone numbers.
+[2026-11-21 10:06:56] Parsing LIST MOBILIZES DOMINION CITY CHOBA.xlsx...
+[2026-11-21 10:06:56] Parsing Igwuruta Mobilization 1.xlsx...
+[2026-11-21 10:06:56] Parsing Mobilization coupons.xlsx...
+[2026-11-21 10:06:56] Parsing mobilizations Day 2.ods...
+[2026-11-21 10:06:56] === Parsing & Deduplication Stats ===
+[2026-11-21 10:06:56]   Igwuruta Mobilization 1.xlsx_batch_duplicate: 1
+[2026-11-21 10:06:56]   Igwuruta Mobilization 1.xlsx_clean_new: 441
+[2026-11-21 10:06:56]   Igwuruta Mobilization 1.xlsx_db_duplicate: 12
+[2026-11-21 10:06:56]   Igwuruta Mobilization 1.xlsx_invalid_phone: 16
+[2026-11-21 10:06:56]   Igwuruta Mobilization 1.xlsx_total_rows: 470
+[2026-11-21 10:06:56]   LIST MOBILIZES DOMINION CITY CHOBA.xlsx_batch_duplicate: 131
+[2026-11-21 10:06:56]   LIST MOBILIZES DOMINION CITY CHOBA.xlsx_clean_new: 757
+[2026-11-21 10:06:56]   LIST MOBILIZES DOMINION CITY CHOBA.xlsx_invalid_phone: 31
+[2026-11-21 10:06:56]   LIST MOBILIZES DOMINION CITY CHOBA.xlsx_total_rows: 919
+[2026-11-21 10:06:56]   Mobilization coupons.xlsx_batch_duplicate: 9
+[2026-11-21 10:06:56]   Mobilization coupons.xlsx_clean_new: 161
+[2026-11-21 10:06:56]   Mobilization coupons.xlsx_invalid_phone: 4
+[2026-11-21 10:06:56]   Mobilization coupons.xlsx_total_rows: 174
+[2026-11-21 10:06:56]   mobilizations Day 2.ods_clean_new: 61
+[2026-11-21 10:06:56]   mobilizations Day 2.ods_invalid_phone: 2
+[2026-11-21 10:06:56]   mobilizations Day 2.ods_total_rows: 63
+[2026-11-21 10:06:56] Total clean new records to insert: 1420
+[2026-11-21 10:06:56] Remaining tasks to insert: 1420
+[2026-11-21 10:06:56] Launching 5 polite upload workers...
+[2026-11-21 10:06:58] Progress: 50/1420 inserted (21.7 rec/s)
+[2026-11-21 10:07:00] Progress: 100/1420 inserted (25.8 rec/s)
+[2026-11-21 10:07:01] Progress: 150/1420 inserted (27.6 rec/s)
+[2026-11-21 10:07:03] Progress: 200/1420 inserted (28.2 rec/s)
+[2026-11-21 10:07:05] Progress: 250/1420 inserted (28.7 rec/s)
+[2026-11-21 10:07:06] Progress: 300/1420 inserted (28.9 rec/s)
+[2026-11-21 10:07:08] Progress: 350/1420 inserted (29.2 rec/s)
+[2026-11-21 10:07:10] Progress: 400/1420 inserted (28.7 rec/s)
+[2026-11-21 10:07:11] Progress: 450/1420 inserted (29.0 rec/s)
+[2026-11-21 10:07:13] Progress: 500/1420 inserted (29.2 rec/s)
+[2026-11-21 10:07:15] Progress: 550/1420 inserted (29.4 rec/s)
+[2026-11-21 10:07:16] Progress: 600/1420 inserted (29.6 rec/s)
+[2026-11-21 10:07:18] Progress: 650/1420 inserted (29.7 rec/s)
+[2026-11-21 10:07:19] Progress: 700/1420 inserted (29.8 rec/s)
+[2026-11-21 10:07:31] Failed to insert +2348038835059 (NELSON): Max retries exceeded
+[2026-11-21 10:07:31] Failed to insert +2349130948273 (BLESSING): Max retries exceeded
+[2026-11-21 10:07:31] Failed to insert +2348158954240 (ANELE NJOKU): Max retries exceeded
+[2026-11-21 10:07:31] Failed to insert +2347080914550 (BARTHOLOMEW CHISOM): Max retries exceeded
+[2026-11-21 10:07:31] Failed to insert +2348104054361 (OGECHI WABALI): Max retries exceeded
+[2026-11-21 10:07:43] Failed to insert +2347035104895 (ORDU KNOWLEDGE OGONMA): Max retries exceeded
+[2026-11-21 10:07:43] Failed to insert +2349039171870 (CHINADU): Max retries exceeded
+[2026-11-21 10:07:43] Failed to insert +2348066626559 (OVURDAH): Max retries exceeded
+[2026-11-21 10:07:43] Failed to insert +2349064723540 (EBIFARI): Max retries exceeded
+[2026-11-21 10:07:43] Failed to insert +2348064056544 (ALICHUKWU): Max retries exceeded
+[2026-11-21 10:07:54] Failed to insert +2348126529941 (EMEKA): Max retries exceeded
+[2026-11-21 10:07:54] Failed to insert +2349036904188 (EDORA): Max retries exceeded
+[2026-11-21 10:07:54] Failed to insert +2348138403114 (ESTHER): Max retries exceeded
+[2026-11-21 10:07:54] Failed to insert +2348059498025 (DANIEL): Max retries exceeded
+[2026-11-21 10:07:55] Failed to insert +2348073235291 (ELIZABETH): Max retries exceeded
+[2026-11-21 10:08:03] Progress: 750/1420 inserted (11.1 rec/s)
+[2026-11-21 10:08:05] Progress: 800/1420 inserted (11.6 rec/s)
+[2026-11-21 10:08:06] Progress: 850/1420 inserted (12.1 rec/s)
+[2026-11-21 10:08:08] Progress: 900/1420 inserted (12.5 rec/s)
+[2026-11-21 10:08:09] Progress: 950/1420 inserted (12.9 rec/s)
+[2026-11-21 10:08:11] Progress: 1000/1420 inserted (13.3 rec/s)
+[2026-11-21 10:08:12] Progress: 1050/1420 inserted (13.7 rec/s)
+[2026-11-21 10:08:14] Progress: 1100/1420 inserted (14.1 rec/s)
+[2026-11-21 10:08:15] Progress: 1150/1420 inserted (14.4 rec/s)
+[2026-11-21 10:08:17] Progress: 1200/1420 inserted (14.8 rec/s)
+[2026-11-21 10:08:19] Progress: 1250/1420 inserted (15.1 rec/s)
+[2026-11-21 10:08:20] Progress: 1300/1420 inserted (15.4 rec/s)
+[2026-11-21 10:08:32] Failed to insert +2348128716722 (Salahu Ioris): Max retries exceeded
+[2026-11-21 10:08:32] Failed to insert +2348157066884 (Saliku Isiyaku): Max retries exceeded
+[2026-11-21 10:08:32] Failed to insert +2348030862744 (Sotonye): Max retries exceeded
+[2026-11-21 10:08:32] Failed to insert +2348030913789 (Samson): Max retries exceeded
+[2026-11-21 10:08:32] Failed to insert +2348165182443 (Stanley): Max retries exceeded
+[2026-11-21 10:08:43] Failed to insert +2349161826988 (Success): Max retries exceeded
+[2026-11-21 10:08:44] Failed to insert +2348038751044 (U. K): Max retries exceeded
+[2026-11-21 10:08:44] Failed to insert +2348030970436 (Tatiana Sam): Max retries exceeded
+[2026-11-21 10:08:44] Failed to insert +2347065171715 (ThankGod): Max retries exceeded
+[2026-11-21 10:08:44] Failed to insert +2349066825190 (Sunday): Max retries exceeded
+[2026-11-21 10:08:55] Failed to insert +2347025514863 (Uche): Max retries exceeded
+[2026-11-21 10:08:55] Failed to insert +2348104360193 (Udo): Max retries exceeded
+[2026-11-21 10:08:55] Failed to insert +2348144483859 (Ugochi): Max retries exceeded
+[2026-11-21 10:08:55] Failed to insert +2347071781225 (Victor): Max retries exceeded
+[2026-11-21 10:08:55] Failed to insert +2349131898341 (Victor): Max retries exceeded
+[2026-11-21 10:09:02] Progress: 1350/1420 inserted (10.7 rec/s)
+[2026-11-21 10:09:03] === Import Completed: 1390 inserted in 127.0s ===
+[2026-11-21 10:09:08] === Starting Mobilization Import ===
+[2026-11-21 10:09:08] Fetching all existing coupons in DB to ensure zero duplicate insertion...
+[2026-11-21 10:09:14] Found 14475 total DB rows, 13876 unique existing phone numbers.
+[2026-11-21 10:09:14] Parsing LIST MOBILIZES DOMINION CITY CHOBA.xlsx...
+[2026-11-21 10:09:14] Parsing Igwuruta Mobilization 1.xlsx...
+[2026-11-21 10:09:14] Parsing Mobilization coupons.xlsx...
+[2026-11-21 10:09:14] Parsing mobilizations Day 2.ods...
+[2026-11-21 10:09:14] === Parsing & Deduplication Stats ===
+[2026-11-21 10:09:14]   Igwuruta Mobilization 1.xlsx_db_duplicate: 454
+[2026-11-21 10:09:14]   Igwuruta Mobilization 1.xlsx_invalid_phone: 16
+[2026-11-21 10:09:14]   Igwuruta Mobilization 1.xlsx_total_rows: 470
+[2026-11-21 10:09:14]   LIST MOBILIZES DOMINION CITY CHOBA.xlsx_clean_new: 15
+[2026-11-21 10:09:14]   LIST MOBILIZES DOMINION CITY CHOBA.xlsx_db_duplicate: 873
+[2026-11-21 10:09:14]   LIST MOBILIZES DOMINION CITY CHOBA.xlsx_invalid_phone: 31
+[2026-11-21 10:09:14]   LIST MOBILIZES DOMINION CITY CHOBA.xlsx_total_rows: 919
+[2026-11-21 10:09:14]   Mobilization coupons.xlsx_clean_new: 15
+[2026-11-21 10:09:14]   Mobilization coupons.xlsx_db_duplicate: 155
+[2026-11-21 10:09:14]   Mobilization coupons.xlsx_invalid_phone: 4
+[2026-11-21 10:09:14]   Mobilization coupons.xlsx_total_rows: 174
+[2026-11-21 10:09:14]   mobilizations Day 2.ods_db_duplicate: 61
+[2026-11-21 10:09:14]   mobilizations Day 2.ods_invalid_phone: 2
+[2026-11-21 10:09:14]   mobilizations Day 2.ods_total_rows: 63
+[2026-11-21 10:09:14] Total clean new records to insert: 30
+[2026-11-21 10:09:14] Loaded checkpoint with 1390 previously inserted phones.
+[2026-11-21 10:09:14] Remaining tasks to insert: 30
+[2026-11-21 10:09:14] Launching 5 polite upload workers...
+[2026-11-21 10:09:16] === Import Completed: 30 inserted in 1.3s ===
